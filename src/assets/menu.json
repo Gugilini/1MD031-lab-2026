@@ -1,0 +1,29 @@
+[
+    {
+        "name": "Krabby Patty",
+        "kCal": 750,
+        "lactose": true,
+        "gluten": true,
+        "description":"The legendary treasure of the deep blue sea! Layered with melting cheese, crisp lettuce, and top-secret signature sauce.",
+        "url": "/img/KrabbyPatty.png"
+
+    },
+
+    {
+        "name": "The Barnacle Burger",
+        "kCal": 950,
+        "lactose": true,
+        "gluten": true,
+        "description": "Loaded for a high-tide appetite! This rugged masterpiece features a hearty beef patty topped with a mountain of golden, crispy deep-fried onion strings (the finest barnacles this side of the ocean), sharp melted cheddar, and a tangy kick of Trench Tartar sauce.",
+        "url": "/img/TheBarnacleBurger.png"
+    },
+
+    {
+        "name": "The Salty Sailor Slider",
+        "kCal": 880,
+        "lactose": true,
+        "gluten": true,
+        "description": "Small in size, but mighty in flavor! A trio of savory sliders stacked high with melted Swiss cheese, smoky bacon, and a daring splash of zesty Abyss Aioli. Perfect for sailors who like a little danger with dinner.",
+        "url": "/img/TheSaltySailorSlider.png"
+    }
+]
